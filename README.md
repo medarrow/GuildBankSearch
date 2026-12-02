@@ -2,6 +2,8 @@
 
 A search bar for the **Turtle WoW guild bank** (1.12.1 client).
 
+![Searching for "bar": the bars on the current tab stay bright, everything else fades, and the tab buttons show 21 matches on the first tab and 2 on the last](screenshots/search-bar.webp)
+
 Type part of an item name, and the bank shows you where it is:
 
 - On the tab you're viewing, items that don't match fade out.
@@ -9,6 +11,10 @@ Type part of an item name, and the bank shows you where it is:
 - The search ignores case and matches any part of the name. Random-suffix items ("Bracers *of the Bear*") match on their full name.
 - Enter or Esc leaves the box. Closing the bank clears the search.
 - The box hides on the Log and Money Log tabs.
+
+When nothing on the open tab matches, the tab buttons tell you where to look. Here the last tab holds 12 essences:
+
+![Searching for "essence": nothing on the current tab matches, and the last tab's button shows 12 matches](screenshots/search-essence.webp)
 
 ## Installation
 
