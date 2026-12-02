@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: GuildBankSearch
+## Notes: Adds a search bar to the Turtle WoW guild bank. Items that don't match are dimmed, and each tab shows how many matches it holds.
+## Author: medarrow
+## Version: 1.0.0
+## X-Website: https://github.com/medarrow/GuildBankSearch
+## X-License: MIT
+## OptionalDeps: GW2_UI, pfUI
+
+GuildBankSearch.lua
