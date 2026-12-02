@@ -12,7 +12,7 @@ Type part of an item name, and the bank shows you where it is:
 - Enter or Esc leaves the box. Closing the bank clears the search.
 - The box hides on the Log and Money Log tabs.
 
-!(screenshots/search-essence.webp)
+![Search for "essence"](screenshots/search-essence.webp)
 
 ## Installation
 
