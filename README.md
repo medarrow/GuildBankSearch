@@ -12,9 +12,7 @@ Type part of an item name, and the bank shows you where it is:
 - Enter or Esc leaves the box. Closing the bank clears the search.
 - The box hides on the Log and Money Log tabs.
 
-The tab buttons tell you where to look. Here the last tab holds 12 slots of essences:
-
-![Searching for "essence" the last tab's button shows 12 matches](screenshots/search-essence.webp)
+!(screenshots/search-essence.webp)
 
 ## Installation
 
